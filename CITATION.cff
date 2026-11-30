@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: This repository is a copy of the companion resource for the Beyond Efficiency
+  survey. Please cite the original project.
+title: Awesome Resource-Efficient LLM Papers
+type: software
+authors:
+- given-names: Guangji
+  family-names: Bai
+- given-names: Zheng
+  family-names: Chai
+- given-names: Chen
+  family-names: Ling
+- given-names: Shiyu
+  family-names: Wang
+- given-names: Jiaying
+  family-names: Lu
+- given-names: Nan
+  family-names: Zhang
+- given-names: Tingwei
+  family-names: Shi
+- given-names: Ziyang
+  family-names: Yu
+- given-names: Mengdan
+  family-names: Zhu
+- given-names: Yifei
+  family-names: Zhang
+- given-names: Xinyuan
+  family-names: Song
+- given-names: Carl
+  family-names: Yang
+- given-names: Yue
+  family-names: Cheng
+- given-names: Liang
+  family-names: Zhao
+repository-code: https://github.com/Hik289/tests
+url: https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers
